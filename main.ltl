@@ -1,0 +1,15 @@
+// ltl-finger/main.ltl
+//
+// Finger protocol (RFC 1288) server.
+//
+// This is an early skeleton — contribution is welcome! See the
+// README for build instructions.
+
+import std::io
+import std::fmt
+
+pub fn main(args: [str]) -> Int {
+    io::println("ltl-finger v0.1.0")
+    io::println("Finger protocol (RFC 1288) server.")
+    0
+}
